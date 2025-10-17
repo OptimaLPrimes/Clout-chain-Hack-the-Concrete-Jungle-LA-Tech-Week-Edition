@@ -1,3 +1,64 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "avatar-1",
+      "description": "Avatar for Tech D-Vine channel",
+      "imageUrl": "https://picsum.photos/seed/1/100/100",
+      "imageHint": "tech logo"
+    },
+    {
+      "id": "avatar-2",
+      "description": "Avatar for Gourmet Journeys channel",
+      "imageUrl": "https://picsum.photos/seed/2/100/100",
+      "imageHint": "food logo"
+    },
+    {
+      "id": "avatar-3",
+      "description": "Avatar for Pixel Pioneers channel",
+      "imageUrl": "https://picsum.photos/seed/3/100/100",
+      "imageHint": "gaming logo"
+    },
+    {
+      "id": "avatar-4",
+      "description": "Avatar for Zenith Finance channel",
+      "imageUrl": "https://picsum.photos/seed/4/100/100",
+      "imageHint": "finance logo"
+    },
+    {
+      "id": "avatar-5",
+      "description": "Avatar for Fit Fusion channel",
+      "imageUrl": "https://picsum.photos/seed/5/100/100",
+      "imageHint": "fitness logo"
+    },
+    {
+      "id": "banner-1",
+      "description": "Banner for Tech D-Vine channel",
+      "imageUrl": "https://picsum.photos/seed/101/1200/300",
+      "imageHint": "abstract technology"
+    },
+    {
+      "id": "banner-2",
+      "description": "Banner for Gourmet Journeys channel",
+      "imageUrl": "https://picsum.photos/seed/102/1200/300",
+      "imageHint": "food flatlay"
+    },
+    {
+      "id": "banner-3",
+      "description": "Banner for Pixel Pioneers channel",
+      "imageUrl": "https://picsum.photos/seed/103/1200/300",
+      "imageHint": "abstract gaming"
+    },
+    {
+      "id": "banner-4",
+      "description": "Banner for Zenith Finance channel",
+      "imageUrl": "https://picsum.photos/seed/104/1200/300",
+      "imageHint": "stock market"
+    },
+    {
+      "id": "banner-5",
+      "description": "Banner for Fit Fusion channel",
+      "imageUrl": "https://picsum.photos/seed/105/1200/300",
+      "imageHint": "fitness equipment"
+    }
+  ]
 }

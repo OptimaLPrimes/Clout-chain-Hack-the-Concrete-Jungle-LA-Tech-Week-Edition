@@ -18,7 +18,7 @@ import {
 } from "@/components/ui/card"
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar"
 import { Badge } from "@/components/ui/badge"
-import { ArrowRight, Youtube, Waypoints, Sparkles } from "lucide-react"
+import { ArrowRight, Youtube, Waypoints, Sparkles, Atom } from "lucide-react"
 
 export default function LandingPage() {
   const trendingChannels = [...channels]
@@ -51,7 +51,7 @@ export default function LandingPage() {
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </Link>
                 <Link
-                  href="#"
+                  href="#how-it-works"
                   className={buttonVariants({ variant: "outline", size: "lg" })}
                 >
                   Learn More
@@ -80,7 +80,7 @@ export default function LandingPage() {
                 </div>
                 <h3 className="text-lg font-bold">1. Connect Channel</h3>
                 <p className="text-sm text-muted-foreground">
-                  Link your YouTube channel to CloutChain to analyze your engagement metrics.
+                  Link your YouTube channel to CloutChain to analyze your engagement metrics. Our oracle fetches real-time data to power your token.
                 </p>
               </div>
               <div className="grid gap-1 text-center">
@@ -89,7 +89,7 @@ export default function LandingPage() {
                 </div>
                 <h3 className="text-lg font-bold">2. Mint Your Token</h3>
                 <p className="text-sm text-muted-foreground">
-                  Create a unique ERC-20 token that represents your channel's influence and value.
+                  Create a unique ERC-20 token that represents your channel's influence. This token becomes tradable on decentralized exchanges.
                 </p>
               </div>
               <div className="grid gap-1 text-center">
@@ -98,7 +98,7 @@ export default function LandingPage() {
                 </div>
                 <h3 className="text-lg font-bold">3. Grow & Trade</h3>
                 <p className="text-sm text-muted-foreground">
-                  As your engagement grows, so does your token's value. Fans can invest and trade.
+                  As your channel engagement grows, so does your token's intrinsic value. Fans and investors can buy, sell, and trade your token.
                 </p>
               </div>
             </div>
@@ -169,19 +169,35 @@ export default function LandingPage() {
       </main>
 
       {/* Footer */}
-      <footer className="flex flex-col gap-2 sm:flex-row py-6 w-full shrink-0 items-center px-4 md:px-6 border-t">
-        <p className="text-xs text-muted-foreground">&copy; 2024 CloutChain. All rights reserved.</p>
-        <nav className="sm:ml-auto flex gap-4 sm:gap-6">
-          <Link href="#" className="text-xs hover:underline underline-offset-4">
-            Docs
-          </Link>
-          <Link href="#" className="text-xs hover:underline underline-offset-4">
-            GitHub
-          </Link>
-          <Link href="#" className="text-xs hover:underline underline-offset-4">
-            Twitter
-          </Link>
-        </nav>
+      <footer className="w-full border-t bg-card text-card-foreground">
+        <div className="container py-8 px-4 md:px-6">
+          <div className="flex flex-col md:flex-row items-center justify-between gap-6">
+            <div className="flex items-center gap-2">
+              <Atom className="w-6 h-6 text-primary" />
+              <span className="font-bold text-lg">CloutChain</span>
+            </div>
+            <p className="text-sm text-muted-foreground text-center md:text-left">
+              Decentralizing influence, one creator at a time.
+            </p>
+            <nav className="flex gap-4 sm:gap-6">
+              <Link href="#" className="text-sm hover:text-primary underline-offset-4 transition-colors">
+                Docs
+              </Link>
+              <Link href="#" className="text-sm hover:text-primary underline-offset-4 transition-colors">
+                GitHub
+              </Link>
+              <Link href="#" className="text-sm hover:text-primary underline-offset-4 transition-colors">
+                Community
+              </Link>
+              <Link href="#" className="text-sm hover:text-primary underline-offset-4 transition-colors">
+                Twitter
+              </Link>
+            </nav>
+          </div>
+          <div className="mt-6 border-t pt-6 text-center text-xs text-muted-foreground">
+            &copy; {new Date().getFullYear()} CloutChain. All rights reserved.
+          </div>
+        </div>
       </footer>
     </div>
   )

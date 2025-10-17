@@ -1,6 +1,6 @@
 "use client"
 
-import { useState } from "react"
+import { useEffect } from "react"
 import { Wallet, CheckCircle } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import {
@@ -12,22 +12,35 @@ import {
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu"
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar"
+import { useIsConnected } from "@/hooks/use-is-connected"
 
 export function ConnectWallet() {
-  const [isConnected, setIsConnected] = useState(false)
-  const [walletAddress, setWalletAddress] = useState("")
-  const [balance] = useState(1.25) // Mock balance
+  const { isConnected, setIsConnected, walletAddress, setWalletAddress } = useIsConnected()
+  const balance = 1.25 // Mock balance
 
   const handleConnect = () => {
     const mockAddress = `0x${[...Array(40)].map(() => Math.floor(Math.random() * 16).toString(16)).join('')}`
     setWalletAddress(mockAddress)
     setIsConnected(true)
+    localStorage.setItem("wallet-connected", "true")
+    localStorage.setItem("wallet-address", mockAddress)
   }
 
   const handleDisconnect = () => {
     setIsConnected(false)
     setWalletAddress("")
+    localStorage.removeItem("wallet-connected")
+    localStorage.removeItem("wallet-address")
   }
+
+  useEffect(() => {
+    const connected = localStorage.getItem("wallet-connected")
+    const address = localStorage.getItem("wallet-address")
+    if (connected === "true" && address) {
+      setIsConnected(true)
+      setWalletAddress(address)
+    }
+  }, [setIsConnected, setWalletAddress])
 
   if (!isConnected) {
     return (

@@ -3,6 +3,7 @@ import { Poppins } from "next/font/google";
 import "./globals.css";
 import { Toaster } from "@/components/ui/toaster";
 import { cn } from "@/lib/utils";
+import { AppHeader } from "@/components/layout/header";
 
 const poppins = Poppins({ 
   subsets: ["latin"],
@@ -33,7 +34,10 @@ export default function RootLayout({
           poppins.variable
         )}
       >
-        {children}
+        <div className="flex min-h-screen w-full flex-col">
+          <AppHeader />
+          <main className="flex-1">{children}</main>
+        </div>
         <Toaster />
       </body>
     </html>
